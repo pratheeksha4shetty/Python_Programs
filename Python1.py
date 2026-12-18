@@ -260,3 +260,13 @@ if count == 2:
     print("Prime number")
 else:
     print("Not a prime number")
+
+number = 12345
+reverse = 0
+
+while number > 0:
+    digit = number % 10
+    reverse = reverse * 10 + digit
+    number = number // 10
+
+print("Reversed number:", reverse)
