@@ -48,7 +48,6 @@ print("Odd numbers:", Odd)
 print("Even count:", len(Even))
 print("Odd count:", len(Odd))
 
-
 # rev string
 name = "Python"
 rev = ""
@@ -56,7 +55,6 @@ for var in name:
     rev = var + rev
 print("Original string:", name)
 print("Reversed string:", rev)
-
 
 # vowels and consonant
 name = "automation"
@@ -170,7 +168,6 @@ while number>0:
     number=number//10
 print("reversed number:",rev)
 
-
 # palindrome number(121,1331,12321)
 number = 9876
 original=number
@@ -220,7 +217,6 @@ while number>0:
 print("the count of the given number:",count)
 
 
-
 # Armstrong Number(An Armstrong number is a number equal to the sum of its digits raised to the power of the number of digits.
 # ("1^3 + 5^3 + 3^3 = 153")
 number = 123
@@ -261,12 +257,11 @@ if count == 2:
 else:
     print("Not a prime number")
 
+ # Reverse a Number
 number = 12345
 reverse = 0
-
 while number > 0:
     digit = number % 10
     reverse = reverse * 10 + digit
     number = number // 10
-
 print("Reversed number:", reverse)
