@@ -1019,3 +1019,194 @@ while i < len(numbers):
 print("Most frequent element:", most_frequent)
 print("Frequency:", max_count) 
 
+# Find the Second Largest Number in a List
+numbers = [10, 25, 8, 45, 30]
+largest = second_largest = float('-inf')
+for num in numbers:
+    if num > largest:
+        second_largest = largest
+        largest = num
+    elif num > second_largest and num != largest:
+        second_largest = num
+print("Largest number:", largest)
+print("Second largest number:", second_largest)
+
+# Find the Second Smallest Number in a List
+numbers = [25, 10, 45, 8, 30]
+smallest = second_smallest = float('inf')
+for num in numbers:
+    if num < smallest:
+        second_smallest = smallest
+        smallest = num
+    elif num < second_smallest and num != smallest:
+        second_smallest = num
+print("Smallest number:", smallest)
+print("Second smallest number:", second_smallest)
+
+# Count Even and Odd Numbers in a List
+numbers = [10, 15, 20, 25, 30, 35, 40]
+even_count = 0
+odd_count = 0
+for num in numbers:
+    if num % 2 == 0:
+        even_count = even_count + 1
+    else:
+        odd_count = odd_count + 1
+print("Even numbers count:", even_count)
+print("Odd numbers count:", odd_count)
+
+# Remove Duplicate Elements from a List
+numbers = [10, 20, 30, 20, 40, 10, 50, 30]
+unique_numbers = []
+for num in numbers:
+    if num not in unique_numbers:
+        unique_numbers.append(num)
+print("Original list:", numbers)
+print("List after removing duplicates:", unique_numbers)
+
+# Find Common Elements in Two Lists
+list1 = [10, 20, 30, 40, 50]
+list2 = [30, 40, 50, 60, 70]
+common = []
+for num in list1:
+    if num in list2 and num not in common:
+        common.append(num)
+print("Common elements:", common)
+
+
+# Find the Missing Number in a List
+numbers = [1, 2, 3, 5, 6, 7, 8]
+n = 8
+total = n * (n + 1) // 2
+list_sum = 0
+for num in numbers:
+    list_sum = list_sum + num
+missing = total - list_sum
+print("Missing number:", missing)
+
+
+# Find the Frequency of Each Element in a List
+numbers = [10, 20, 10, 30, 20, 10, 40, 30]
+frequency = {}
+for num in numbers:
+    if num in frequency:
+        frequency[num] = frequency[num] + 1
+    else:
+        frequency[num] = 1
+print("Element frequency:")
+for key, value in frequency.items():
+    print(key, ":", value)
+
+
+# Separate Positive and Negative Numbers in a List
+numbers = [10, -5, 0, 20, -15, 30, -8, 0]
+positive = []
+negative = []
+zeros = []
+for num in numbers:
+    if num > 0:
+        positive.append(num)
+    elif num < 0:
+        negative.append(num)
+    else:
+        zeros.append(num)
+print("Positive numbers:", positive)
+print("Negative numbers:", negative)
+print("Zeros:", zeros)
+
+# Reverse a List Without Using reverse()
+numbers = [10, 20, 30, 40, 50]
+reversed_list = []
+for num in numbers:
+    reversed_list.insert(0, num)
+print("Original list:", numbers)
+print("Reversed list:", reversed_list)
+
+# Find the Sum of All Elements in a List Without Using sum()
+numbers = [10, 20, 30, 40, 50]
+total = 0
+for num in numbers:
+    total = total + num
+print("Sum of all elements:", total)
+
+# Find the Product of All Elements in a List
+numbers = [2, 3, 4, 5]
+product = 1
+for num in numbers:
+    product = product * num
+print("Product of all elements:", product)
+
+# Move All Zeros to the End of a List
+numbers = [0, 10, 0, 20, 30, 0, 40]
+result = []
+for num in numbers:
+    if num != 0:
+        result.append(num)
+zero_count = len(numbers) - len(result)
+for i in range(zero_count):
+    result.append(0)
+print("Original list:", numbers)
+print("Updated list:", result)
+
+# Find the Largest Difference Between Two Elements in a List
+numbers = [10, 45, 20, 80, 30, 5]
+largest = numbers[0]
+smallest = numbers[0]
+for num in numbers:
+    if num > largest:
+        largest = num
+    if num < smallest:
+        smallest = num
+difference = largest - smallest
+print("Largest number:", largest)
+print("Smallest number:", smallest)
+print("Largest difference:", difference)
+
+# Check Whether Two Lists Are Equal
+list1 = [10, 20, 30, 40]
+list2 = [10, 20, 30, 40]
+if list1 == list2:
+    print("Both lists are equal")
+else:
+    print("Both lists are not equal")
+
+# Find the Index of an Element Without Using index()
+numbers = [10, 20, 30, 40, 50]
+search = 30
+found = False
+for i in range(len(numbers)):
+    if numbers[i] == search:
+        print("Element found at index:", i)
+        found = True
+        break
+if not found:
+    print("Element not found")
+
+# Rotate a List to the Left by One Position
+numbers = [10, 20, 30, 40, 50]
+first = numbers[0]
+for i in range(len(numbers) - 1):
+    numbers[i] = numbers[i + 1]
+numbers[-1] = first
+print("Rotated list:", numbers)
+
+
+# Rotate a List to the Right by One Position
+numbers = [10, 20, 30, 40, 50]
+last = numbers[-1]
+for i in range(len(numbers) - 1, 0, -1):
+    numbers[i] = numbers[i - 1]
+numbers[0] = last
+print("Rotated list:", numbers)
+
+# Merge Two Lists Without Using extend()
+list1 = [10, 20, 30]
+list2 = [40, 50, 60]
+merged_list = []
+for num in list1:
+    merged_list.append(num)
+for num in list2:
+    merged_list.append(num)
+print("First list:", list1)
+print("Second list:", list2)
+print("Merged list:", merged_list)
